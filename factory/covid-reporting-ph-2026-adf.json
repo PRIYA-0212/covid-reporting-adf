@@ -1,0 +1,16 @@
+{
+	"name": "covid-reporting-ph-2026-adf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "14ad6b04-a42b-4a5b-b053-195ece21b1f5",
+		"tenantId": "a094b451-a38e-4816-a351-545e00ff52aa"
+	}
+}
